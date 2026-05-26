@@ -1,0 +1,43 @@
+2026-05-25 22:58:58 [INFO] HV000001: Hibernate Validator 9.0.1.Final
+2026-05-25 22:58:58 [INFO] Starting Bai3Application using Java 17.0.9 with PID 5499 (/Users/mac/Documents/Study/Rikkei/Ki 3/Session_05_Java_WebService/Session10/Bai3/build/classes/java/main started by mac in /Users/mac/Documents/Study/Rikkei/Ki 3/Session_05_Java_WebService/Session10/Bai3)
+2026-05-25 22:58:58 [INFO] No active profile set, falling back to 1 default profile: "default"
+2026-05-25 22:58:58 [INFO] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25 22:58:58 [INFO] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25 22:58:59 [INFO] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25 22:58:59 [INFO] Finished Spring Data repository scanning in 19 ms. Found 2 JPA repository interfaces.
+2026-05-25 22:58:59 [INFO] Tomcat initialized with port 8080 (http)
+2026-05-25 22:58:59 [INFO] Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-25 22:58:59 [INFO] Starting service [Tomcat]
+2026-05-25 22:58:59 [INFO] Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25 22:58:59 [INFO] Root WebApplicationContext: initialization completed in 567 ms
+2026-05-25 22:58:59 [INFO] HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25 22:58:59 [INFO] HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25 22:58:59 [INFO] No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25 22:58:59 [INFO] HikariPool-1 - Starting...
+2026-05-25 22:59:00 [INFO] HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b80011
+2026-05-25 22:59:00 [INFO] HikariPool-1 - Start completed.
+2026-05-25 22:59:00 [WARN] HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25 22:59:00 [INFO] HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/Session10_Bai3?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.4
+	Default catalog/schema: Session10_Bai3/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25 22:59:00 [INFO] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25 22:59:00 [INFO] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25 22:59:00 [INFO] Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-25 22:59:01 [WARN] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25 22:59:01 [INFO] Starting ProtocolHandler ["http-nio-8080"]
+2026-05-25 22:59:01 [INFO] Tomcat started on port 8080 (http) with context path '/'
+2026-05-25 22:59:01 [INFO] Started Bai3Application in 2.655 seconds (process running for 3.289)
+2026-05-25 22:59:57 [INFO] Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25 22:59:57 [INFO] Graceful shutdown complete
+2026-05-25 22:59:57 [INFO] Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25 22:59:57 [INFO] HikariPool-1 - Shutdown initiated...
+2026-05-25 22:59:57 [INFO] HikariPool-1 - Shutdown completed.
